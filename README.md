@@ -1,13 +1,8 @@
-# google-place-lookup
+# placelens
 
-`google-place-lookup` is the clean Python package in this workspace.
+`placelens` is the clean Python package in this workspace.
 
-It is intentionally small:
-
-- standard-library-only
-- no Flask server
-- no browser automation
-- no `popular_times` field
+It is intentionally small.
 
 It performs a best-effort Google place lookup and returns the fields this path
 extracts reliably today:
@@ -32,13 +27,13 @@ python3 app.py "Costco Wholesale Yangjae"
 Or as a module:
 
 ```bash
-python3 -m google_place_lookup "Costco Wholesale Yangjae"
+python3 -m placelens "Costco Wholesale Yangjae"
 ```
 
 ## Use It As A Library
 
 ```python
-from google_place_lookup import lookup_place
+from placelens import lookup_place
 
 result = lookup_place("Costco Wholesale Yangjae")
 ```
@@ -47,12 +42,10 @@ result = lookup_place("Costco Wholesale Yangjae")
 
 ```bash
 python3 -m pip install .
-google-place-lookup "Costco Wholesale Yangjae"
+placelens "Costco Wholesale Yangjae"
 ```
 
 ## Notes
 
 - This package depends on undocumented Google response formats, so it should be
   treated as best-effort rather than a stable API client.
-- The browser-backed Thorium/CDP experiments live in the separate
-  `../thorium-cdp-experiments` project.

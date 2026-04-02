@@ -20,7 +20,7 @@ search = lookup_place
 
 def _build_parser():
     parser = argparse.ArgumentParser(
-        prog="google-place-lookup",
+        prog="placelens",
         description="Fetch Google place details for a query.",
     )
     parser.add_argument(

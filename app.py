@@ -1,4 +1,4 @@
-from google_place_lookup.app import main
+from placelens.app import main
 
 
 if __name__ == "__main__":
