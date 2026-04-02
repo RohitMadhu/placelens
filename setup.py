@@ -14,6 +14,11 @@ setup(
     long_description_content_type="text/markdown",
     packages=["placelens"],
     python_requires=">=3.9",
+    extras_require={
+        "dev": [
+            "pytest",
+        ]
+    },
     entry_points={
         "console_scripts": [
             "placelens=placelens.app:main",

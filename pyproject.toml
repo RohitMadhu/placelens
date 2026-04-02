@@ -10,8 +10,14 @@ readme = "README.md"
 requires-python = ">=3.9"
 dependencies = []
 
+[project.optional-dependencies]
+dev = ["pytest"]
+
 [project.scripts]
 placelens = "placelens.app:main"
 
 [tool.setuptools]
 packages = ["placelens"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

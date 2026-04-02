@@ -41,6 +41,13 @@ python3 -m pip install .
 placelens "Costco Wholesale Yangjae"
 ```
 
+## Test It
+
+```bash
+python3 -m pip install -e ".[dev]"
+pytest
+```
+
 ## Notes
 
 - This package depends on undocumented Google response formats, so it should be
