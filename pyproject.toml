@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "google-place-lookup"
+version = "0.1.0"
+description = "Best-effort, zero-dependency Google place details lookup CLI and library."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+google-place-lookup = "google_place_lookup.app:main"
+
+[tool.setuptools]
+packages = ["google_place_lookup"]
