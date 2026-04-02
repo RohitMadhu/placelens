@@ -1,10 +1,6 @@
 # placelens
 
-`placelens` is the clean Python package in this workspace.
-
-It is intentionally small.
-
-It performs a best-effort Google place lookup and returns the fields this path
+`placelens` is a Python package that performs a best-effort Google place lookup and returns the fields this path
 extracts reliably today:
 
 - `title`
